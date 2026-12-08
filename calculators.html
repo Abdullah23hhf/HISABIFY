@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zakat Calculator 2026: Gold, Silver, Cash, Stocks &amp; Business | Hisabify</title>
+<meta name="description" content="Calculate Zakat on all your assets in one place: gold by karat (24K, 22K, 21K, 18K), silver, cash, bank savings, shares, crypto and business stock, minus debts due now.">
+<link rel="canonical" href="https://hisabify.online/calculators.html">
+<meta name="theme-color" content="#0b3d2e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hisabify">
+<meta property="og:title" content="Zakat Calculator 2026: Gold, Silver, Cash, Stocks &amp; Business | Hisabify">
+<meta property="og:description" content="Calculate Zakat on all your assets in one place: gold by karat (24K, 22K, 21K, 18K), silver, cash, bank savings, shares, crypto and business stock, minus debts due now.">
+<meta property="og:url" content="https://hisabify.online/calculators.html">
+<meta property="og:image" content="https://hisabify.online/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<!-- ADSENSE: after approval-request, paste your AdSense <script> tag on the next line -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPDWWEN978"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CPDWWEN978');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hisabify.online/"},{"@type":"ListItem","position":2,"name":"Zakat Calculator","item":"https://hisabify.online/calculators.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Zakat Calculator","url":"https://hisabify.online/calculators.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Hisabify home"><span class="brand-mark" aria-hidden="true">H</span><span class="brand-name">Hisabify</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="calculators.html" aria-current="page">Calculator</a></li><li><a href="nisab.html">Nisab</a></li><li><a href="knowledge-hub.html">Guides</a></li><li><a href="fatawa.html">Rulings</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="about.html">About</a></li></ul></nav>
+  </div>
+</header>
+<nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Zakat Calculator</li></ol></nav>
+<main id="main">
+<div class="wrap page-head">
+  <span class="eyebrow">Calculator</span>
+  <h1>Zakat Calculator 2026</h1>
+  <p class="lede">Enter what you own and owe on your zakat date. The calculator adds everything together, subtracts debts due now, checks the nisab and shows the 2.5% due. Nothing you type is sent anywhere; it is calculated in your browser.</p>
+</div>
+
+<div class="wrap">
+  <form class="calc" id="zakat-form" aria-label="Zakat calculator">
+    <fieldset>
+      <legend>1. Prices and settings</legend>
+      <div class="fields">
+        <div class="field"><label for="z-cur">Currency label <span class="hint">For example PKR, USD, GBP, SAR</span></label><input id="z-cur" value="USD" maxlength="5"></div>
+        <div class="field"><label for="z-unit">Prices below are per</label><select id="z-unit"><option value="gram">gram</option><option value="tola">tola (11.664 g)</option><option value="10g">10 grams</option></select></div>
+        <div class="field"><label for="z-gold-price">24K gold price <span class="hint">Today&apos;s local price for pure gold</span></label><input id="z-gold-price" type="number" inputmode="decimal" min="0" step="any" value="129.40"></div>
+        <div class="field"><label for="z-silver-price">Silver price <span class="hint">Today&apos;s local price for pure silver</span></label><input id="z-silver-price" type="number" inputmode="decimal" min="0" step="any" value="1.69"></div>
+        <div class="field"><label for="z-nisab">Nisab basis</label><select id="z-nisab"><option value="silver">Silver nisab (cautious, widely recommended)</option><option value="gold">Gold nisab</option><option value="auto">Hanafi rule: gold only if you own nothing but gold</option></select></div>
+        <div class="field"><label for="z-std">Nisab weights</label><select id="z-std"><option value="hanafi">87.48 g gold / 612.36 g silver (South Asia)</option><option value="standard">85 g gold / 595 g silver</option></select></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>2. Gold and silver (weight in grams)</legend>
+      <div class="fields">
+        <div class="field"><label for="z-g24">24K gold</label><input id="z-g24" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-g22">22K gold <span class="hint">Counted at 91.6% purity</span></label><input id="z-g22" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-g21">21K gold <span class="hint">Counted at 87.5% purity</span></label><input id="z-g21" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-g18">18K gold <span class="hint">Counted at 75% purity</span></label><input id="z-g18" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-silver">Silver</label><input id="z-silver" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>3. Cash and investments (value)</legend>
+      <div class="fields">
+        <div class="field"><label for="z-cash">Cash at home</label><input id="z-cash" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-bank">Bank accounts and savings</label><input id="z-bank" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-foreign">Foreign currency (converted)</label><input id="z-foreign" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-shares">Shares held for trading <span class="hint">Full market value</span></label><input id="z-shares" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-funds">Long-term shares and funds <span class="hint">Zakatable portion; see the note below</span></label><input id="z-funds" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-crypto">Crypto <span class="hint">Market value on your zakat date</span></label><input id="z-crypto" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>4. Business and money owed to you</legend>
+      <div class="fields">
+        <div class="field"><label for="z-stock">Business stock for sale <span class="hint">At current selling value</span></label><input id="z-stock" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-receivable">Customer receivables you expect to collect</label><input id="z-receivable" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-lent">Money you lent and expect back</label><input id="z-lent" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-other">Other zakatable assets <span class="hint">Plots bought to resell, committee (BC) paid in, etc.</span></label><input id="z-other" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>5. Debts due now</legend>
+      <div class="fields">
+        <div class="field"><label for="z-debt">Personal debts due now</label><input id="z-debt" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-bills">Unpaid bills, rent, salaries, supplier invoices</label><input id="z-bills" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+        <div class="field"><label for="z-install">Loan instalments currently due <span class="hint">Not the whole remaining loan</span></label><input id="z-install" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+      </div>
+    </fieldset>
+
+    <div class="result" aria-live="polite">
+      <dl>
+        <dt>Total zakatable assets</dt><dd id="r-assets">0.00</dd>
+        <dt>Debts subtracted</dt><dd id="r-debts">0.00</dd>
+        <dt>Net zakatable wealth</dt><dd id="r-net">0.00</dd>
+        <dt>Nisab</dt><dd id="r-nisab">&mdash;</dd>
+      </dl>
+      <p class="total">Zakat due: <span id="r-due">0.00</span></p>
+      <p class="status" id="r-status"></p>
+    </div>
+    <p class="meta">Default prices are USD spot prices from 29 October 2026 (gold about 129.40 per gram, silver about 1.69 per gram). Always replace them with the price on your zakat date in your own currency.</p>
+  </form>
+</div>
+
+<div class="narrow prose">
+  <h2>How this calculator works</h2>
+  <p>Zakat is worked out on your total wealth, not on each item separately. That is why the calculator adds everything into one figure before checking the nisab. A person with a little gold, some savings and some stock may be above the nisab overall even if no single item is.</p>
+  <ul>
+    <li><strong>Gold by karat:</strong> only the pure gold content is zakatable, so 22K weight is multiplied by 0.916, 21K by 0.875 and 18K by 0.75, then valued at the 24K price. Some people value jewellery at the price a jeweller would pay for it, which is also acceptable; use the <a href="smart.html">gold karat calculator</a> for details.</li>
+    <li><strong>Debts:</strong> only amounts that are due now are subtracted. For a long-term loan, many contemporary scholars allow only the instalments due in the coming year to be deducted, not the whole balance.</li>
+    <li><strong>Nisab basis:</strong> the silver nisab is lower and is widely recommended for cash and mixed savings. In Hanafi fiqh, when gold is combined with cash, silver or trade goods, the total is compared with the silver nisab; the gold nisab is used only when you own nothing but gold. The third option applies that rule.</li>
+  </ul>
+
+  <h3>Long-term shares and mutual funds</h3>
+  <p>If you buy shares to trade, count their full market value. If you hold them long term for dividends, many scholars, following the AAOIFI standard, allow you to pay only on your share of the company&apos;s zakatable assets (cash, receivables and stock). A common shortcut, when that information is not available, is to count about one third of the market value, though paying on the full value is the safer option. Enter whichever figure you choose in the long-term field.</p>
+
+  <h2 id="ushr">Ushr calculator (Zakat on farm produce)</h2>
+  <p>Ushr is the Zakat on crops and is due at harvest, not once a year. It is 10% of the produce for land watered by rain or rivers, and 5% for land irrigated at the farmer&apos;s cost (tube well, canal water you pay for, or hand watering). Most scholars set a nisab for produce of five wasq (roughly 650 kg); in the Hanafi school, Ushr is due on any amount.</p>
+</div>
+<div class="narrow">
+  <form class="calc" id="ushr-form" aria-label="Ushr calculator">
+    <div class="fields">
+      <div class="field"><label for="u-cur">Currency label</label><input id="u-cur" value="PKR" maxlength="5"></div>
+      <div class="field"><label for="u-value">Value of harvested produce</label><input id="u-value" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+      <div class="field"><label for="u-irrigation">How was the land watered?</label><select id="u-irrigation"><option value="0.1">Rain, river or spring (10%)</option><option value="0.05">Tube well or paid irrigation (5%)</option></select></div>
+    </div>
+    <div class="result" aria-live="polite"><p class="total">Ushr due (<span id="u-rate">10%</span>): <span id="u-due">0.00</span></p></div>
+  </form>
+</div>
+<div class="narrow prose">
+  <h2>Before you pay</h2>
+  <ul>
+    <li>Make the intention (niyyah) that the payment is Zakat when you give it or set it aside.</li>
+    <li>Give it to people in the <a href="who-can-receive-zakat.html">eight eligible categories</a>. You do not have to tell the recipient that it is Zakat.</li>
+    <li>If your situation is complicated (inheritance, a company, large debts), confirm with a scholar. This calculator is an educational tool, not a fatwa.</li>
+  </ul>
+</div>
+
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2>Hisabify</h2>
+        <p>Free Zakat calculators and plain-language guides, with sources and the views of the different schools of thought. Made in Pakistan.</p>
+      </div>
+      <div>
+        <h2>Calculators</h2>
+        <ul><li><a href="calculators.html">Zakat calculator</a></li><li><a href="nisab.html">Nisab calculator</a></li><li><a href="smart.html">Gold karat calculator</a></li></ul>
+      </div>
+      <div>
+        <h2>Guides</h2>
+        <ul><li><a href="zakat-on-gold.html">Zakat on gold</a></li><li><a href="zakat-on-salary.html">Zakat on salary</a></li><li><a href="zakat-on-business.html">Zakat on business</a></li><li><a href="zakat-on-crypto.html">Zakat on crypto</a></li><li><a href="who-can-receive-zakat.html">Who can receive Zakat</a></li></ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="references.html">References</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="cookies.html">Cookies</a></li></ul>
+      </div>
+    </div>
+    <p class="bottom">&copy; 2026 Hisabify &middot; Educational information, not a fatwa &middot; <a href="mailto:hisabify.online@gmail.com">hisabify.online@gmail.com</a></p>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
